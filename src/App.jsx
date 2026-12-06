@@ -927,7 +927,7 @@ function g_() {
         ],
       }),
       (0, O.jsx)(`div`, {
-        className: `mt-3 text-[10px] uppercase tracking-[0.35em] opacity-70`,
+        className: `text-gold/85 relative mt-10 flex justify-center text-[10px] uppercase tracking-[0.35em]`,
         children: (0, O.jsx)(Credit, {}),
       }),
     ],
