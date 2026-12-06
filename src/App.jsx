@@ -910,12 +910,12 @@ function g_() {
                   children: `With love & best wishes`,
                 }),
                 (0, O.jsx)(`p`, {
-                  className: `text-ivory font-display mt-3 text-2xl font-light`,
+                  className: `text-ivory font-display mt-3 text-xl font-light`,
                   children: `Eeli Emmanuel & Smt. Jyothi`,
                 }),
                 (0, O.jsx)(`span`, { className: `rule-gold mt-6 w-16` }),
                 (0, O.jsxs)(`p`, {
-                  className: `text-ivory/45 mt-5 flex items-center justify-center gap-1.5 text-[0.6rem] tracking-[0.3em] uppercase`,
+                  className: `text-ivory/60 mt-5 flex items-center justify-center gap-1.5 text-[0.6rem] tracking-[0.3em] uppercase`,
                   children: [
                     (0, O.jsx)(Yg, { className: `text-gold h-3 w-3 fill-current` }),
                     ` With best compliments from relatives and friends`,
