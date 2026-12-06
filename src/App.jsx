@@ -917,8 +917,7 @@ function g_() {
                 (0, O.jsxs)(`p`, {
                   className: `text-ivory/60 mt-5 flex items-center justify-center gap-1.5 text-[0.6rem] tracking-[0.3em] uppercase`,
                   children: [
-                    (0, O.jsx)(Yg, { className: `text-gold h-3 w-3 fill-current` }),
-                    ` With best compliments from relatives and friends`,
+                    `With best compliments from relatives and friends`,
                   ],
                 }),
               ],
