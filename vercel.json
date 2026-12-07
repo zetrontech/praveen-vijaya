@@ -1,6 +1,3 @@
 {
-  "rewrites": [
-    { "source": "/invite", "destination": "/index.html" },
-    { "source": "/wedding", "destination": "/index.html" }
-  ]
+  "rewrites": [{ "source": "/(invite|wedding|save-the-date)", "destination": "/index.html" }]
 }
